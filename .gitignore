@@ -1,0 +1,15 @@
+# セッションcookie が入るので絶対にコミットしない
+.env
+
+# Playwright の永続ブラウザプロファイル
+.browser-profile/
+
+# 依存
+node_modules/
+
+# ビルド成果物
+dist/
+src/embedded-fallback.ts
+
+# 動作確認用の一時ファイル
+.inspect-like-button.ts
